@@ -1,0 +1,10 @@
+instance,n,m,chi_bb,chi_ilp,chi_known,time_bb,time_ilp,nodes_bb,match
+random_n10_p0.3_seed42,10,17,3,3,,0.0011,0.1445,0,True
+random_n10_p0.5_seed42,10,21,4,4,,0.0012,0.0591,0,True
+random_n20_p0.3_seed42,20,67,5,5,,0.0042,0.3349,209,True
+random_n20_p0.5_seed42,20,98,6,6,,0.0007,0.197,0,True
+random_n30_p0.3_seed42,30,143,5,5,,0.007,0.331,195,True
+random_n30_p0.5_seed42,30,217,7,7,,1.15,25.8194,52357,True
+c:\Users\hp\Desktop\optimisation combinatoire\data\dimacs\myciel3,11,20,4,4,4.0,0.0018,0.2518,154,True
+c:\Users\hp\Desktop\optimisation combinatoire\data\dimacs\myciel4,23,71,5,5,5.0,0.2193,9.2761,21425,True
+c:\Users\hp\Desktop\optimisation combinatoire\data\dimacs\queen5_5,25,160,5,5,5.0,0.0015,0.2782,0,True
